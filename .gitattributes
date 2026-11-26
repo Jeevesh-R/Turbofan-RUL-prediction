@@ -1,0 +1,3 @@
+*.txt -text
+*.pdf binary
+*.ipynb text eol=lf
